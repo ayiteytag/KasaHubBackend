@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KasaHubBackend", "KasaHubBackend.csproj", "{F373AE26-9418-45B2-AD67-2F16758BC0D9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F373AE26-9418-45B2-AD67-2F16758BC0D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F373AE26-9418-45B2-AD67-2F16758BC0D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F373AE26-9418-45B2-AD67-2F16758BC0D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F373AE26-9418-45B2-AD67-2F16758BC0D9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {66189AAB-7F1C-4BD8-A63E-41D9ACE4D2FB}
+	EndGlobalSection
+EndGlobal
